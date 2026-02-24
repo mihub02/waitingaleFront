@@ -5,4 +5,6 @@ export const boardApi = {
   register: (data) => api.post('/board/reg', data),
   // 목록 조회 : GET
   getList: () => api.get('/board/list'),
+// 상세 조회
+  getRead: (idx) => api.get(`/board/read/${idx}`),
 }

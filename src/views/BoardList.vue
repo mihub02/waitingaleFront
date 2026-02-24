@@ -1,11 +1,11 @@
 <template>
   <div>
     <h2>게시판 목록</h2>
-    <ul v-for="item in list" :key="item.idx">
-      <li>
-        {{ item.idx }} |
+    <ul>
+    <li v-for="item in list" :key="item.idx">
+        {{ item.idx }} | 
         <router-link :to="'/board/' + item.idx">{{ item.title }}</router-link>
-      </li>
+    </li>
     </ul>
   </div>
 </template>

@@ -5,7 +5,7 @@ const router = createRouter({
   routes: [
     {
       path: '/',
-      redirect: '/board' // 홈 접속 시 목록으로 자동 이동
+      redirect: '/board'
     },
     {
       path: '/register',
@@ -16,6 +16,11 @@ const router = createRouter({
       path: '/board',
       name: 'boardList',
       component: () => import('../views/BoardList.vue'),
+    },
+    {
+      path: '/board/:idx',
+      name: 'boardDetail',
+      component: () => import('../views/BoardDetail.vue')
     },
   ],
 })
