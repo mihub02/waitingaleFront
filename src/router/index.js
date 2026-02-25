@@ -22,6 +22,11 @@ const router = createRouter({
       name: 'boardDetail',
       component: () => import('../views/BoardDetail.vue')
     },
+    {
+      path: '/board/update/:idx',
+      name: 'boardUpdate',
+      component: () => import('../views/BoardWrite.vue'),
+    },
   ],
 })
 

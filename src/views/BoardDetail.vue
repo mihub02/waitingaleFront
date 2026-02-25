@@ -8,6 +8,7 @@
     </div>
     
     <button @click="$router.push('/board')">목록으로</button>
+    <button @click="$router.push('/board/update/' + post.idx)">수정</button>
   </div>
   
   <div v-else>
