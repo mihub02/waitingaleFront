@@ -10,22 +10,29 @@ const router = createRouter({
     {
       path: '/register',
       name: 'register',
-      component: () => import('../views/BoardWrite.vue'),
+      component: () => import('@/views/BoardWrite.vue'),
     },
     {
       path: '/board',
       name: 'boardList',
-      component: () => import('../views/BoardList.vue'),
+      component: () => import('@/views/BoardList.vue'),
     },
     {
       path: '/board/:idx',
       name: 'boardDetail',
-      component: () => import('../views/BoardDetail.vue')
+      component: () => import('@/views/BoardDetail.vue')
     },
     {
       path: '/board/update/:idx',
       name: 'boardUpdate',
-      component: () => import('../views/BoardWrite.vue'),
+      component: () => import('@/views/BoardWrite.vue'),
+    },
+
+    // user 기능
+    {
+      path: '/signup',
+      name: 'userSignup',
+      component: () => import('@/views/UserSignup.vue'),
     },
   ],
 })
