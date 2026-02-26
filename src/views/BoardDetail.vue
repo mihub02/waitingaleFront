@@ -9,6 +9,7 @@
     
     <button @click="$router.push('/board')">목록으로</button>
     <button @click="$router.push('/board/update/' + post.idx)">수정</button>
+    <button @click="onDelete">삭제</button>
   </div>
   
   <div v-else>
@@ -35,4 +36,11 @@ onMounted(async () => {
     router.push('/board')
   }
 })
+
+const onDelete = async () => {
+  if (confirm('삭제할까요?')) {
+    await boardApi.delete(route.params.idx)
+    router.push('/board')
+  }
+}
 </script>
